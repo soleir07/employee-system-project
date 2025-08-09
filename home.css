@@ -1,0 +1,238 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    justify-content: left;
+    align-items: left;
+    background-image: url(bg.webp);
+}
+header {
+    background-color:  #59b1c7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    height: 40px;
+    margin-right: 10px;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+nav ul li {
+    position: relative;
+    margin-right: 20px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+nav ul li a:hover {
+    background-color: #f1f1f1;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+.dropdown-content a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+}
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.hero {
+    text-align:left;
+    padding: 50px 20px;
+    color: rgb(11, 11, 11);
+    min-height:100vh;
+}
+.hero h1 {
+    text-align: left;
+    font-size: 60px;
+    padding: 20px;
+
+    margin: 50px;
+   
+}
+.hero p {
+
+    margin: 10px 80px ;
+}
+footer {
+    background-color:  #59b1c7; /* Dark background for contrast */
+    color: #fff; /* White text */
+    text-align: center; /* Center-align text */
+    padding: 10px 0; /* Add some spacing */
+    font-size: 14px; /* Adjust text size */
+    position:fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0; /* Remove default margin */
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 500px) {
+    .main {
+        width: 90%;
+        padding: 15px;
+    }
+}
+.scan {
+    width: 500px;
+    height:420px;
+    margin: 100px 100px 0 100px;
+    padding: 20px;
+    background-color:transparent;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    justify-content: left;
+}
+/* Style for the approval table */
+main {
+    padding: 20px;
+    text-align: center;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #343a40;
+    color: #fff;
+}
+button {
+    padding: 5px 10px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:first-child {
+    background-color: #28a745; /* Green for "Approve" */
+    color: white;
+}
+
+button:last-child {
+    background-color: #dc3545; /* Red for "Reject" */
+    color: white;
+}
+.accept-btn {
+    background-color: #4CAF50; /* Green for Accept */
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.accept-btn:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+.reject-btn {
+    background-color: #f44336; /* Red for Reject */
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.reject-btn:hover {
+    background-color: #d32f2f; /* Darker red on hover */
+}
+/* *Style for approval * */
+main {
+    padding: 20px;
+    text-align: center;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #343a40;
+    color: #fff;
+}
+button {
+    padding: 5px 10px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:first-child {
+    background-color: #28a745; /* Green for "Approve" */
+    color: white;
+}
+
+button:last-child {
+    background-color: #dc3545; /* Red for "Reject" */
+    color: white;
+}
+.accept-btn {
+    background-color: #4CAF50; /* Green for Accept */
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.accept-btn:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+.reject-btn {
+    background-color: #f44336; /* Red for Reject */
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.reject-btn:hover {
+    background-color: #d32f2f; /* Darker red on hover */
+}
+ 

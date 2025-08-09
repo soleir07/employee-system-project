@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <link rel="icon" href="qr.png">
+    <title>QR Attendance</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="qr.png" alt="QR Attendance Logo">
+            <span>QR Attendance</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li class="dropdown">
+                    <a href="#">Employee</a>
+                    <div class="dropdown-content">
+                        <a href="login.html">Login</a>
+                        <a href="register.html">Register</a>
+                    </div>
+                </li>
+                <li><a href="takeattendance.html">Attendance</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="form-container">
+        <h2>Employee Registration</h2>
+        <form method="POST" action="add_to_activations.php" enctype="multipart/form-data">
+            <div class="form-group form-row">
+                <div>
+                    <label for="department">Department</label>
+                    <select id="department" name="department">
+                        <option value="">Select Department</option>
+                        <option value="">HR</option>
+                        <option value="">Software Developer</option>
+                        <option value="">Customer Support</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="designation">Designation</label>
+                    <input type="text" name="designation" placeholder="Enter designation">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="name">Employee Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter name">
+            </div>
+            <div class="form-group form-row">
+                <div>
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter email">
+                </div>
+                <div>
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" name="phone" placeholder="Ph No">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Password">
+            </div>
+            <div class="form-group">
+                <label>Gender</label>
+                <div>
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="photo">Employee Photo</label>
+                <input type="file" id="photo" name="photo">
+            </div>
+            <div class="form-group">
+                <button type="submit">Register</button>
+            </div>
+        </form>
+    </div>
+    <footer>
+        <p>&copy; 2025 QR Attendance | All rights reserved.</p>
+    </footer>
+</body>
+</html>

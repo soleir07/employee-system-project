@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <link rel="icon" href="qr.png">
+    <title>QR Attendance</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="qr.png" alt="QR Attendance Logo">
+            <span>QR Attendance</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="registration.html">Register Employee</a></li>
+                    <li class="dropdown">
+                        <a href=" ">Login</a>
+                        <div class="dropdown-content">
+                            <a href="admin.html">Admin</a>
+                            <a href="login.html">Employee</a>
+                </li>
+                <li><a href="takeattendance.html">Attendance</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="main">
+        <h1>Admin Login</h1>
+        <form name="form" action="">
+            <input type="text" id="user" name="user" placeholder="Username" required />
+            <input type="password" id="pass" name="pass" placeholder="Password" required />
+            <button type="submit">Login</button>
+        </form>
+    </div>
+    <footer>
+        <p>&copy; 2025 QR Attendance | All rights reserved.</p>
+    </footer>
+</body>
+</html>

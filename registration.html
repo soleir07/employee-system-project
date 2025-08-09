@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reg.css">
+    <title>Employee Registration</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="qr.png" alt="QR Attendance Logo">
+            <span>QR Attendance</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="registration.html">Register Employee</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="takeattendance.html">Attendance</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1>Employee Registration</h1>
+    <form method="POST" action="process_registration.php" enctype="multipart/form-data">
+        <h2>Personal Information</h2>
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Enter full name" required>
+
+        <label for="employeeId">Employee ID:</label>
+        <input type="text" id="employeeId" name="employeeId" placeholder="Enter employee ID" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="Enter school email address" required>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Password">
+        </div>
+        <label for="sex">Sex:</label>
+        <select id="sex" name="sex" required>
+            <option value="Female">Female</option>
+            <option value="Male">Male</option>
+        </select>
+    
+        </div>
+        <div class="form-group">
+            <label for="photo">Employee Photo</label>
+            <input type="file" id="photo" name="photo">
+        </div>
+
+        <label for="employeeType">Employee Type:</label>
+        <select id="employeeType" name="employeeType" onchange="toggleFields()" required>
+            <option value="">Select Type</option>
+            <option value="Professor">Professor</option>
+            <option value="Staff">Staff</option>
+        </select>
+
+        <!-- Professor-Specific Fields -->
+        <div id="professorFields" class="hidden">
+            <h2>Professor Details</h2>
+            <label for="department">Department:</label>
+            <select id="department" name="department">
+                <option value="CCS">College of Computer Studies</option>
+                <option value="CTE">College of Teacher Education</option>
+                <option value="CCJ">College of Criminal Justice</option>
+                <option value="CBA">College of Business Administration</option>
+                <option value="CAS">College of Arts and Science</option>
+            </select>
+
+            <label for="academicPosition">Academic Position:</label>
+            <input type="text" id="academicPosition" name="academicPosition" placeholder="Enter position (e.g., Assistant Professor)">
+
+            <label for="subject">Class Subject:</label>
+            <input type="text" id="subject" name="subject" placeholder="Enter subject (e.g., Computer Programming)">
+
+            <label for="days">Class Days:</label>
+            <input type="text" id="days" name="days" placeholder="Enter days (e.g., Monday, Wednesday)">
+
+            <label for="time">Class Time:</label>
+            <input type="time" id="time" name="time">
+
+            <label for="location">Class Location:</label>
+            <input type="text" id="location" name="location" placeholder="Enter classroom (e.g., Room 101)">
+        </div>
+
+        <!-- Staff-Specific Fields -->
+        <div id="staffFields" class="hidden">
+            <h2>Staff Details</h2>
+            <label for="jobTitle">Job Title:</label>
+            <input type="text" id="jobTitle" name="jobTitle" placeholder="Enter job title (e.g., Administrative Assistant)">
+
+            <label for="officeLocation">Office Location:</label>
+            <input type="text" id="officeLocation" name="officeLocation" placeholder="Enter office location (e.g., Room 202)">
+
+            <label for="workShift">Work Shift:</label>
+            <input type="text" id="workShift" name="workShift" placeholder="Enter shift timing (e.g., 8:00 AM - 5:00 PM)">
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+    
+    <footer>
+        <p>&copy; 2025 QR Attendance | All rights reserved.</p>
+    </footer>
+    
+    <script>
+        function toggleFields() {
+            const employeeType = document.getElementById('employeeType').value;
+            const professorFields = document.getElementById('professorFields');
+            const staffFields = document.getElementById('staffFields');
+
+            professorFields.classList.add('hidden');
+            staffFields.classList.add('hidden');
+
+            if (employeeType === 'Professor') {
+                professorFields.classList.remove('hidden');
+            } else if (employeeType === 'Staff') {
+                staffFields.classList.remove('hidden');
+            }
+        }
+    </script>
+
+    <style>
+        .hidden {
+            display: none;
+        }
+    </style>
+</body>
+</html>
